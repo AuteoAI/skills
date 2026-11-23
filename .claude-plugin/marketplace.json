@@ -1,0 +1,16 @@
+{
+  "name": "auteo",
+  "owner": {
+    "name": "Auteo"
+  },
+  "plugins": [
+    {
+      "name": "auteo-creative",
+      "source": "./",
+      "description": "Compose AI music from a prompt or lyrics, and generate images, video, and speech with Auteo.",
+      "homepage": "https://auteo.ai/apps/free-ai-music-generator",
+      "category": "productivity"
+    }
+  ],
+  "description": "Music, image, video, and speech generation skills for Auteo."
+}

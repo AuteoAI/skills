@@ -11,6 +11,24 @@ npx skills add AuteoAI/skills             # install the skills into your agent
 
 Then ask your agent things like "make a 16:9 thumbnail of a fox in the snow", "animate this image into a 5 second clip" "write me a lo-fi track for coding" or "read this script aloud in a calm voice".
 
+### Plugin marketplaces
+
+Claude Code:
+
+```text
+/plugin marketplace add AuteoAI/skills
+/plugin install auteo-creative@auteo
+```
+
+Codex:
+
+```sh
+codex plugin marketplace add AuteoAI/skills
+codex plugin add auteo-creative@auteo
+```
+
+Try the [Auteo music generator](https://auteo.ai/apps/free-ai-music-generator) in your browser or ask your agent to create a track from a prompt or lyrics.
+
 ## Install
 
 The skills call the `auteo` command, so install and sign in first:

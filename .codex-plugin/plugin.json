@@ -1,0 +1,17 @@
+{
+  "name": "auteo-creative",
+  "version": "1.0.0",
+  "description": "Compose AI music from a prompt or lyrics, and generate images, video, and speech with Auteo.",
+  "author": {
+    "name": "Auteo"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Auteo Creative",
+    "shortDescription": "Create AI music, images, video, and speech",
+    "longDescription": "Compose AI music from a prompt or lyrics, and generate images, video, and speech with Auteo.",
+    "developerName": "Auteo",
+    "category": "Design",
+    "websiteURL": "https://auteo.ai/apps/free-ai-music-generator"
+  }
+}
