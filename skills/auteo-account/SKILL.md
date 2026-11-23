@@ -1,7 +1,7 @@
 ---
 name: auteo-account
 description: Check the user's Auteo (auteo.ai) account — sign-in state, plan, credit balance and models that are free for them — and handle "not logged in" or "not enough credits". Use when the user asks how many credits they have, what plan they are on, whether they can afford a generation, or before a large batch of image, video or music generations. Also use when another Auteo command fails with exit code 3 (not logged in) or 4 (not enough credits).
-license: UNLICENSED
+license: MIT
 allowed-tools: Bash
 metadata:
   version: 0.1.0

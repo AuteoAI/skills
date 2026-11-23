@@ -1,7 +1,7 @@
 ---
 name: auteo-generate-image
 description: Generate or edit images with the user's Auteo (auteo.ai) account — text-to-image and image-to-image with GPT Image, Nano Banana, Seedream, Z-Image and FLUX. Use when the user asks to create, draw, render, design or edit a picture, illustration, product shot, thumbnail, poster or any still image, even if they do not mention Auteo. Spends the user's credits. NOT for video (use auteo-generate-video) or music (use auteo-generate-music).
-license: UNLICENSED
+license: MIT
 allowed-tools: Bash, Read
 metadata:
   version: 0.1.0

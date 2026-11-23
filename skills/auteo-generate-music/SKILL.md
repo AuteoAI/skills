@@ -1,7 +1,7 @@
 ---
 name: auteo-generate-music
 description: Generate songs and instrumental music with the user's Auteo (auteo.ai) account using Suno V6 (V6, V6 Mini, V6 Wild) and YuE2 — from a short description, or from your own lyrics, style and title. Use when the user asks for a song, a jingle, background music, a beat or a soundtrack, even if they do not mention Auteo. Spends the user's credits. NOT for sound effects inside a video (use auteo-generate-video with audio).
-license: UNLICENSED
+license: MIT
 allowed-tools: Bash, Read
 metadata:
   version: 0.1.0

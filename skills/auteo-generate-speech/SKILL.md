@@ -1,7 +1,7 @@
 ---
 name: auteo-generate-speech
 description: Turn text into natural speech (text to speech, voiceover, narration) with the user's Auteo (auteo.ai) account using VoxCPM 2 and IndexTTS 2.5 and a set of preset English and Mandarin voices. Use when the user asks to read text aloud, make a voiceover, narration, an audio version of a script, or a spoken line in a given voice or mood, even if they do not mention Auteo. Spends the user's credits, priced per character. NOT for songs or singing (use auteo-generate-music) and NOT for sound inside a video (use auteo-generate-video with audio).
-license: UNLICENSED
+license: MIT
 allowed-tools: Bash, Read
 metadata:
   version: 0.1.0

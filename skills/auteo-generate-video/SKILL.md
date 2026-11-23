@@ -1,7 +1,7 @@
 ---
 name: auteo-generate-video
 description: Generate AI videos with the user's Auteo (auteo.ai) account — text-to-video, image-to-video (first / last frame) and reference-to-video with Seedance 2.5, Seedance 2, MiniMax H3, FastWan and LTX-Video. Use when the user asks to make, animate or render a video clip, an ad, a shot, or to bring an image to life, even if they do not mention Auteo. Spends the user's credits (videos are the most expensive). NOT for still images (use auteo-generate-image) or music (use auteo-generate-music).
-license: UNLICENSED
+license: MIT
 allowed-tools: Bash, Read
 metadata:
   version: 0.1.0
